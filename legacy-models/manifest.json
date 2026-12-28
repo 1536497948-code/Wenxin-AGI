@@ -1,0 +1,627 @@
+{
+  "archives": {
+    "Wenxin-Legacy-Models.zip": {
+      "bytes": 61902096,
+      "sha256": "776e5c18864136f37cd3f206707050bfe21590b716435599150988aee6d2ad04"
+    },
+    "Wenxin-Legacy-Extras.zip": {
+      "bytes": 44777439,
+      "sha256": "f15a2afe89a19520c0d645f248f3d05b658dc159061db133a467847c20491305"
+    }
+  },
+  "files": [
+    {
+      "path": "Guardians-3D.zip",
+      "bytes": 3269916,
+      "sha256": "377cf5dc7ddebb4c5817743669296f2a985bedece92c69e2f4f12fc5ce1b9588",
+      "source": [
+        "Wenxin-Legacy-Extras.zip",
+        "Guardians-3D.zip"
+      ],
+      "retired": true
+    },
+    {
+      "path": "Wenxin-Legacy-Models.zip",
+      "bytes": 61902096,
+      "sha256": "776e5c18864136f37cd3f206707050bfe21590b716435599150988aee6d2ad04",
+      "source": [
+        "Wenxin-Legacy-Models.zip"
+      ],
+      "retired": true
+    },
+    {
+      "path": "Wenxin-Moon-Characters.zip",
+      "bytes": 1893878,
+      "sha256": "145e9b52a764b821dbed6fdbd05f737d832ae0bac1540c0b6af98f72c517174c",
+      "source": [
+        "Wenxin-Legacy-Extras.zip",
+        "Wenxin-Moon-Characters.zip"
+      ],
+      "retired": true
+    },
+    {
+      "path": "Wenxin-Patrol-Minions.zip",
+      "bytes": 2172521,
+      "sha256": "92c7c4643d852a8322c3e1def22bcb792572bc218e30f687867555ee056a7c24",
+      "source": [
+        "Wenxin-Legacy-Extras.zip",
+        "Wenxin-Patrol-Minions.zip"
+      ],
+      "retired": true
+    },
+    {
+      "path": "sky/dist/Guardians/1.glb",
+      "bytes": 1301152,
+      "sha256": "d428063debda057552f4cb0b719e846c0704cf1a20ae7804dc4d4a71787cd8f5",
+      "source": [
+        "Wenxin-Legacy-Models.zip",
+        "Guardians/1.glb"
+      ],
+      "retired": true,
+      "meshes": 13,
+      "animations": 0
+    },
+    {
+      "path": "sky/dist/Guardians/10.glb",
+      "bytes": 1431768,
+      "sha256": "044cb0a2ec90bb43a4df780193c6eee103a79a8526701c7505e9c40cfef6ba16",
+      "source": [
+        "Wenxin-Legacy-Models.zip",
+        "Guardians/10.glb"
+      ],
+      "retired": true,
+      "meshes": 25,
+      "animations": 0
+    },
+    {
+      "path": "sky/dist/Guardians/11.glb",
+      "bytes": 1456104,
+      "sha256": "f4c2ab23fbcae1d41fec74da7a58c28f96789648fd931d3ac01acd99f2a825b0",
+      "source": [
+        "Wenxin-Legacy-Models.zip",
+        "Guardians/11.glb"
+      ],
+      "retired": true,
+      "meshes": 17,
+      "animations": 0
+    },
+    {
+      "path": "sky/dist/Guardians/2.glb",
+      "bytes": 1186060,
+      "sha256": "b91aee6a8650038aca579630476439edbb6c512ac6c479f434b2cc4b3ded74cb",
+      "source": [
+        "Wenxin-Legacy-Models.zip",
+        "Guardians/2.glb"
+      ],
+      "retired": true,
+      "meshes": 16,
+      "animations": 0
+    },
+    {
+      "path": "sky/dist/Guardians/3.glb",
+      "bytes": 1209260,
+      "sha256": "3732c587a25c7ecd7ce640198a62e002b432e4a1c99ca2faf7c65dcdf803fd02",
+      "source": [
+        "Wenxin-Legacy-Models.zip",
+        "Guardians/3.glb"
+      ],
+      "retired": true,
+      "meshes": 15,
+      "animations": 0
+    },
+    {
+      "path": "sky/dist/Guardians/4.glb",
+      "bytes": 1477460,
+      "sha256": "b55ad53970775a97449623f541a31e332003a4ceff7c161bb521393c014cd4df",
+      "source": [
+        "Wenxin-Legacy-Models.zip",
+        "Guardians/4.glb"
+      ],
+      "retired": true,
+      "meshes": 19,
+      "animations": 0
+    },
+    {
+      "path": "sky/dist/Guardians/5.glb",
+      "bytes": 1547852,
+      "sha256": "0778d3d4a8086b18d1312df0511777c3182a349522913afd4c993180b40f27cf",
+      "source": [
+        "Wenxin-Legacy-Models.zip",
+        "Guardians/5.glb"
+      ],
+      "retired": true,
+      "meshes": 20,
+      "animations": 0
+    },
+    {
+      "path": "sky/dist/Guardians/6.glb",
+      "bytes": 2955864,
+      "sha256": "e1ac4e5eb4b9661d532c400c8ce0bf1e0b40e58d89e059103958efa8c7110cb9",
+      "source": [
+        "Wenxin-Legacy-Models.zip",
+        "Guardians/6.glb"
+      ],
+      "retired": true,
+      "meshes": 19,
+      "animations": 0
+    },
+    {
+      "path": "sky/dist/Guardians/7.glb",
+      "bytes": 1008020,
+      "sha256": "4cbe48937731de9cba5a73076695b474950c07018d275f42cf17397e8c334c3e",
+      "source": [
+        "Wenxin-Legacy-Models.zip",
+        "Guardians/7.glb"
+      ],
+      "retired": true,
+      "meshes": 11,
+      "animations": 0
+    },
+    {
+      "path": "sky/dist/Guardians/8.glb",
+      "bytes": 1178724,
+      "sha256": "94e5df8ad179c05e93086f37d2d3dc0e8e8b16652a668076e967686f2da7256c",
+      "source": [
+        "Wenxin-Legacy-Models.zip",
+        "Guardians/8.glb"
+      ],
+      "retired": true,
+      "meshes": 11,
+      "animations": 0
+    },
+    {
+      "path": "sky/dist/Guardians/9.glb",
+      "bytes": 1546956,
+      "sha256": "d422736d3bf679cc3634e6ad36a99a39e5cb117d8f0a0bb05ba66e85cfea5c4d",
+      "source": [
+        "Wenxin-Legacy-Models.zip",
+        "Guardians/9.glb"
+      ],
+      "retired": true,
+      "meshes": 20,
+      "animations": 0
+    },
+    {
+      "path": "sky/dist/Tripo/Rider.glb",
+      "bytes": 3813000,
+      "sha256": "a532e29588a03cef189bd4178d5cbba28c6ff58d07417c089f3a13dee3143c8b",
+      "source": [
+        "Wenxin-Legacy-Models.zip",
+        "Tripo/Rider.glb"
+      ],
+      "retired": false,
+      "meshes": 3,
+      "animations": 0
+    },
+    {
+      "path": "sky/dist/Tripo/Wenxin.blend",
+      "bytes": 4899037,
+      "sha256": "e0611d69835a4dba01611d75c659bc5cf8fbbd05f82eefd777bc1d872541752a",
+      "source": [
+        "Wenxin-Legacy-Extras.zip",
+        "sky/dist/Tripo/Wenxin.blend"
+      ],
+      "retired": true
+    },
+    {
+      "path": "sky/dist/Tripo/Wenxin.glb",
+      "bytes": 5266996,
+      "sha256": "7f956481f697987c30aac27fbea11218db0453d33378600623ff978c6177be44",
+      "source": [
+        "Wenxin-Legacy-Models.zip",
+        "Tripo/Wenxin.glb"
+      ],
+      "retired": false,
+      "meshes": 21,
+      "animations": 0
+    },
+    {
+      "path": "sky/dist/Tripo/Wheelchair.glb",
+      "bytes": 1454140,
+      "sha256": "2d2c0b95c5fc94995676f1fcf8fbf061d5815501702cfe64f15ddc2385c20ffb",
+      "source": [
+        "Wenxin-Legacy-Models.zip",
+        "Tripo/Wheelchair.glb"
+      ],
+      "retired": false,
+      "meshes": 18,
+      "animations": 0
+    },
+    {
+      "path": "sky/dist/Tripo/source.glb",
+      "bytes": 1731948,
+      "sha256": "d05efad0d3d7d77e3986649e00d3ba8beffbca563ed49f15d4d07ec472401cdf",
+      "source": [
+        "Wenxin-Legacy-Models.zip",
+        "Tripo/source.glb"
+      ],
+      "retired": false,
+      "meshes": 1,
+      "animations": 0
+    },
+    {
+      "path": "sky/dist/TripoCast/Cast.blend",
+      "bytes": 26021693,
+      "sha256": "5c4aedcb3b1e6ec20f078fc99e3ba483a659a3b8da0d7597b425369eb2417ca2",
+      "source": [
+        "Wenxin-Legacy-Extras.zip",
+        "sky/dist/TripoCast/Cast.blend"
+      ],
+      "retired": false
+    },
+    {
+      "path": "sky/dist/TripoCast/DeepSeek.glb",
+      "bytes": 4464636,
+      "sha256": "34b1a463fcc752bccb422d8f19cc6bdb3faac2296c90c216801952f954964784",
+      "source": [
+        "Wenxin-Legacy-Models.zip",
+        "TripoCast/DeepSeek.glb"
+      ],
+      "retired": false,
+      "meshes": 2,
+      "animations": 0
+    },
+    {
+      "path": "sky/dist/TripoCast/Doubao1.glb",
+      "bytes": 3189720,
+      "sha256": "37ff86329de4b4a0fe269400e103089000ef819cbd2229f29f1db15c9226f6b5",
+      "source": [
+        "Wenxin-Legacy-Models.zip",
+        "TripoCast/Doubao1.glb"
+      ],
+      "retired": false,
+      "meshes": 1,
+      "animations": 0
+    },
+    {
+      "path": "sky/dist/TripoCast/Doubao2.glb",
+      "bytes": 4391908,
+      "sha256": "c269437f356f249ff855bed840bb32bb75c71fcd44b4abe8ff952db07bf0a71f",
+      "source": [
+        "Wenxin-Legacy-Models.zip",
+        "TripoCast/Doubao2.glb"
+      ],
+      "retired": false,
+      "meshes": 1,
+      "animations": 0
+    },
+    {
+      "path": "sky/dist/TripoCast/DoubaoMinion.glb",
+      "bytes": 3318688,
+      "sha256": "4a4532f0699f0b417f3947963df3908901f9ee905dfda24130edfa3104f09f56",
+      "source": [
+        "Wenxin-Legacy-Models.zip",
+        "TripoCast/DoubaoMinion.glb"
+      ],
+      "retired": false,
+      "meshes": 1,
+      "animations": 0
+    },
+    {
+      "path": "sky/dist/TripoCast/Grok.glb",
+      "bytes": 4654368,
+      "sha256": "4ca4c0490d5bbe3d54d75a4f621eec1f1eeb0c8bb49ba599f22eacdfe687403b",
+      "source": [
+        "Wenxin-Legacy-Models.zip",
+        "TripoCast/Grok.glb"
+      ],
+      "retired": false,
+      "meshes": 1,
+      "animations": 0
+    },
+    {
+      "path": "sky/dist/TripoCast/source/DeepSeek.glb",
+      "bytes": 1654684,
+      "sha256": "54b5139ae83897d602d8c079c573d81934d8163a329014edbbf08987860155bf",
+      "source": [
+        "Wenxin-Legacy-Models.zip",
+        "TripoCast/source/DeepSeek.glb"
+      ],
+      "retired": false,
+      "meshes": 1,
+      "animations": 0
+    },
+    {
+      "path": "sky/dist/TripoCast/source/Doubao1.glb",
+      "bytes": 1251948,
+      "sha256": "8bb013bcf415a122bd02577fa615281cac9c679ccdfeed8a66383e5c7b9cc21d",
+      "source": [
+        "Wenxin-Legacy-Models.zip",
+        "TripoCast/source/Doubao1.glb"
+      ],
+      "retired": false,
+      "meshes": 1,
+      "animations": 0
+    },
+    {
+      "path": "sky/dist/TripoCast/source/Doubao2.glb",
+      "bytes": 1694820,
+      "sha256": "13b46e8c95fb4d328895355f4885cee8089cd6207f4b879b19a403c89ab49287",
+      "source": [
+        "Wenxin-Legacy-Models.zip",
+        "TripoCast/source/Doubao2.glb"
+      ],
+      "retired": false,
+      "meshes": 1,
+      "animations": 0
+    },
+    {
+      "path": "sky/dist/TripoCast/source/DoubaoMinion.glb",
+      "bytes": 1300220,
+      "sha256": "f45663ebb4d5690532f1d94c3d3e8bf542216ea66feaa431e0af2bd287a08f28",
+      "source": [
+        "Wenxin-Legacy-Models.zip",
+        "TripoCast/source/DoubaoMinion.glb"
+      ],
+      "retired": false,
+      "meshes": 1,
+      "animations": 0
+    },
+    {
+      "path": "sky/dist/TripoCast/source/Grok.glb",
+      "bytes": 1819680,
+      "sha256": "3eb2f408f1e4fa3a4d66e9d834f18fb42c6430eaac31d599b13b3b925ef81aea",
+      "source": [
+        "Wenxin-Legacy-Models.zip",
+        "TripoCast/source/Grok.glb"
+      ],
+      "retired": false,
+      "meshes": 1,
+      "animations": 0
+    },
+    {
+      "path": "sky/dist/TripoStars/Claude.glb",
+      "bytes": 1661408,
+      "sha256": "fb834c4306ab25ec3cffb618fe71a23222c44113751d2be48d5a8ab4000cc852",
+      "source": [
+        "Wenxin-Legacy-Models.zip",
+        "TripoStars/Claude.glb"
+      ],
+      "retired": false,
+      "meshes": 1,
+      "animations": 0
+    },
+    {
+      "path": "sky/dist/TripoStars/GLM.glb",
+      "bytes": 1722572,
+      "sha256": "d8bf992aecc9795646df626c9bdd553cdc766b1d57267aa1105af83f140d2594",
+      "source": [
+        "Wenxin-Legacy-Models.zip",
+        "TripoStars/GLM.glb"
+      ],
+      "retired": false,
+      "meshes": 1,
+      "animations": 0
+    },
+    {
+      "path": "sky/dist/TripoStars/Gemini.glb",
+      "bytes": 1836840,
+      "sha256": "f2390450c7377d7b2317b28e84cb77253e140cb801e328cfb6ca93c6bb70591b",
+      "source": [
+        "Wenxin-Legacy-Models.zip",
+        "TripoStars/Gemini.glb"
+      ],
+      "retired": false,
+      "meshes": 1,
+      "animations": 0
+    },
+    {
+      "path": "sky/dist/TripoStars/Kimi.glb",
+      "bytes": 1836668,
+      "sha256": "4ecdd223889fbfd2c22bbab24559ad7d5f12b16635bb90cc20311356b63e7451",
+      "source": [
+        "Wenxin-Legacy-Models.zip",
+        "TripoStars/Kimi.glb"
+      ],
+      "retired": false,
+      "meshes": 1,
+      "animations": 0
+    },
+    {
+      "path": "sky/dist/TripoStars/Qwen.glb",
+      "bytes": 1785416,
+      "sha256": "dde0dce0a264656f5de41fa4d70cb39e74112d337f2a1216454182ff5bfc2e39",
+      "source": [
+        "Wenxin-Legacy-Models.zip",
+        "TripoStars/Qwen.glb"
+      ],
+      "retired": false,
+      "meshes": 1,
+      "animations": 0
+    },
+    {
+      "path": "sky/dist/TripoStars/source/Claude.glb",
+      "bytes": 1661360,
+      "sha256": "b3b7266ac720afd6f7d76545a7db25b56f4e1c2c10a6aa8f3d0ffcb769e0da2f",
+      "source": [
+        "Wenxin-Legacy-Models.zip",
+        "TripoStars/source/Claude.glb"
+      ],
+      "retired": false,
+      "meshes": 1,
+      "animations": 0
+    },
+    {
+      "path": "sky/dist/TripoStars/source/GLM.glb",
+      "bytes": 1722528,
+      "sha256": "c0ebcfee10c33f13b968eaa9788ef04d134b62635910af474b8fd09030eb3f6e",
+      "source": [
+        "Wenxin-Legacy-Models.zip",
+        "TripoStars/source/GLM.glb"
+      ],
+      "retired": false,
+      "meshes": 1,
+      "animations": 0
+    },
+    {
+      "path": "sky/dist/TripoStars/source/Gemini.glb",
+      "bytes": 1836792,
+      "sha256": "08d6a0d1245dc3e93e8527f18f98e4bfb0defde286841d7bf7a046426fa059d9",
+      "source": [
+        "Wenxin-Legacy-Models.zip",
+        "TripoStars/source/Gemini.glb"
+      ],
+      "retired": false,
+      "meshes": 1,
+      "animations": 0
+    },
+    {
+      "path": "sky/dist/TripoStars/source/Kimi.glb",
+      "bytes": 1836620,
+      "sha256": "6b4e27863c0e5a87eca825c32997eb033f197f41a80b1b62979c6adcc666d235",
+      "source": [
+        "Wenxin-Legacy-Models.zip",
+        "TripoStars/source/Kimi.glb"
+      ],
+      "retired": false,
+      "meshes": 1,
+      "animations": 0
+    },
+    {
+      "path": "sky/dist/TripoStars/source/Qwen.glb",
+      "bytes": 1785368,
+      "sha256": "4f8747b85f7f968506ad90be26d23cc5df7671dbaf69ae3028eabc8cfb442998",
+      "source": [
+        "Wenxin-Legacy-Models.zip",
+        "TripoStars/source/Qwen.glb"
+      ],
+      "retired": false,
+      "meshes": 1,
+      "animations": 0
+    },
+    {
+      "path": "sky/dist/Wenxin.blend",
+      "bytes": 2009424,
+      "sha256": "0841d898be1bed8cfa81f3d7dc0e9cfbf7184f513bf52ec0682dcc37d36262cc",
+      "source": [
+        "Wenxin-Legacy-Extras.zip",
+        "sky/dist/Wenxin.blend"
+      ],
+      "retired": true
+    },
+    {
+      "path": "sky/dist/Wenxin.glb",
+      "bytes": 2826484,
+      "sha256": "d63c49d6e0332a20a1931f4106238e751ecb46226501101d7635ff125a75d1e6",
+      "source": [
+        "Wenxin-Legacy-Models.zip",
+        "Wenxin.glb"
+      ],
+      "retired": true,
+      "meshes": 37,
+      "animations": 1
+    },
+    {
+      "path": "sky/dist/Yun.blend",
+      "bytes": 1950692,
+      "sha256": "aa1fde7a6be5c2cb321315e30e1f4c54beee7282a5177b7734f59afbf5309b7b",
+      "source": [
+        "Wenxin-Legacy-Extras.zip",
+        "sky/dist/Yun.blend"
+      ],
+      "retired": true
+    },
+    {
+      "path": "sky/dist/Yun.glb",
+      "bytes": 2713516,
+      "sha256": "45e6f0f60666cb699fa03e88c961d44de3a1742a25db49ecede947e3fa2f2c85",
+      "source": [
+        "Wenxin-Legacy-Models.zip",
+        "Yun.glb"
+      ],
+      "retired": true,
+      "meshes": 25,
+      "animations": 0
+    },
+    {
+      "path": "sky/patrol/models/Claude-Mail_Owl.glb",
+      "bytes": 1509152,
+      "sha256": "82db2150775614cb9d36ccb3ec66d8877c5914b6c095fbd48b0d59ed587ea45d",
+      "source": [
+        "Wenxin-Legacy-Extras.zip",
+        "Wenxin-Patrol-Minions.zip",
+        "Claude-Mail_Owl.glb"
+      ],
+      "retired": true,
+      "meshes": 63,
+      "animations": 2
+    },
+    {
+      "path": "sky/patrol/models/DeepSeek-Whale.glb",
+      "bytes": 1432700,
+      "sha256": "0af822456c73f1da475c01c61ab58571e15241e133e0a00332484ad5a1d7c182",
+      "source": [
+        "Wenxin-Legacy-Extras.zip",
+        "Wenxin-Patrol-Minions.zip",
+        "DeepSeek-Whale.glb"
+      ],
+      "retired": true,
+      "meshes": 62,
+      "animations": 2
+    },
+    {
+      "path": "sky/patrol/models/GLM-Night_Watch.glb",
+      "bytes": 1386424,
+      "sha256": "b71d7d90ee927eb8f2f8fcb4746eb0cded138001172eb5aab7017a9d6c0719ad",
+      "source": [
+        "Wenxin-Legacy-Extras.zip",
+        "Wenxin-Patrol-Minions.zip",
+        "GLM-Night_Watch.glb"
+      ],
+      "retired": true,
+      "meshes": 64,
+      "animations": 2
+    },
+    {
+      "path": "sky/patrol/models/Gemini-Kitten.glb",
+      "bytes": 1772140,
+      "sha256": "96521cfe41776e68c4eb796cf6f1040e863751cf19ebde10e8273d167e3a47dc",
+      "source": [
+        "Wenxin-Legacy-Extras.zip",
+        "Wenxin-Patrol-Minions.zip",
+        "Gemini-Kitten.glb"
+      ],
+      "retired": true,
+      "meshes": 71,
+      "animations": 2
+    },
+    {
+      "path": "sky/patrol/models/Grok-Bat.glb",
+      "bytes": 2209476,
+      "sha256": "0a85bd67bb007efcb14420029d7c1fef98c6d2cfdf3a82bfa69d1333a6599099",
+      "source": [
+        "Wenxin-Legacy-Extras.zip",
+        "Wenxin-Patrol-Minions.zip",
+        "Grok-Bat.glb"
+      ],
+      "retired": true,
+      "meshes": 77,
+      "animations": 2
+    },
+    {
+      "path": "sky/patrol/models/Qwen-Moon_Rabbit.glb",
+      "bytes": 2195528,
+      "sha256": "d3e70a6b673a21a276c85bcfcfd12bc40ed6203831e85edf0d7986708dd9754d",
+      "source": [
+        "Wenxin-Legacy-Extras.zip",
+        "Wenxin-Patrol-Minions.zip",
+        "Qwen-Moon_Rabbit.glb"
+      ],
+      "retired": true,
+      "meshes": 126,
+      "animations": 2
+    },
+    {
+      "path": "sky/patrol/wheels/rigged.glb",
+      "bytes": 5302748,
+      "sha256": "6a5aa049aa5072d71e5330c429bf12aa1b9377817be20baf094c19ec2e18f9d4",
+      "source": [
+        "Wenxin-Legacy-Extras.zip",
+        "sky/patrol/wheels/rigged.glb"
+      ],
+      "retired": true,
+      "meshes": 21,
+      "animations": 2
+    }
+  ]
+}
